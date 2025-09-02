@@ -31,7 +31,8 @@
         ],
         "extensions": [
           ".logika"
-        ]
+        ],
+        "configuration": "./languages/logika-configuration.json"
       }
     ],    
     "commands": [
@@ -341,6 +342,13 @@
             "type": "string"
           }
         }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "logika",
+        "scopeName": "source.logika",
+        "path": "./syntaxes/logika.tmLanguage.json"
       }
     ]
   },
